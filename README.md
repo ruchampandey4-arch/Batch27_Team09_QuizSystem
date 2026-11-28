@@ -100,16 +100,16 @@ END
 ---
 
 ## Flowchart
-![Flowchart](flowchart.png)
+![Flowchart](Flowchart.png)
 
 ---
 
 ## Instructions to Compile and Execute
-*(Keep `quiz_system.c`, `physics.txt`, `maths.txt`, and `computer.txt` in the same folder.)*
+*(Keep `Hackathon_QuizSystem.c`, `physics.txt`, `maths.txt`, and `computer.txt` in the same folder.)*
 
-1. **Compile:** `gcc quiz_system.c -o quiz_system`
-2. **Run (Windows):** `quiz_system.exe`
-3. **Run (Linux/Mac):** `./quiz_system`
+1. **Compile:** `gcc Hackathon_QuizSystem.c -o Hackathon_QuizSystem.out`
+2. **Run (Windows):** `Hackathon_QuizSystem.out`
+3. **Run (Linux/Mac):** `./Hackathon_QuizSystem`
 
 ---
 
